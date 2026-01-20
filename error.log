@@ -1,0 +1,5 @@
+Page.wait_for_selector: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("h3") to be visible
+    - waiting for" https://www.google.com/search?q=what+is+the+future+of+SDET+role+in+IT&sca_esv=fb6ec2c420ab31bb&source=hp&ei=jWFvad71HZ_c1sQPiIS7iAM&iflsig=AFdpzrgAAAAAaW9vnTqfiYhkvZtRQbfeTVjCZJXIl-LC&ved=0ahUKEwie8K…" navigation to finish...
+    - navigated to "https://www.google.com/search?q=what+is+the+future+of+SDET+role+in+IT&sca_esv=fb6ec2c420ab31bb&source=hp&ei=jWFvad71HZ_c1sQPiIS7iAM&iflsig=AFdpzrgAAAAAaW9vnTqfiYhkvZtRQbfeTVjCZJXIl-LC&ved=0ahUKEwie8K…"
